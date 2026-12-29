@@ -1,35 +1,29 @@
-📊 streamlit_test1
-📝 Descripción
+# 📊 Dashboard de ventas — tiendita (Streamlit)
 
-Proyecto simple desarrollado con Streamlit para probar la creación de interfaces interactivas en Python. Sirve como base para futuras aplicaciones de análisis de datos, dashboards o prototipos rápidos.
+Dashboard interactivo de ventas y ganancia de una tienda pequeña, construido
+con **Streamlit, Pandas y Plotly**. Usa datos de ejemplo generados con semilla
+fija, así que corre en cualquier computadora sin archivos extra.
 
-🛠️ Tecnologías utilizadas
+## Qué hace
+- Filtros por categoría y periodo.
+- KPIs: ventas totales, ganancia, margen % y productos vendidos.
+- Gráficas de ventas por categoría y por día.
+- Tabla resumen por producto ordenada por ganancia, con margen %.
+- Conclusión automática: qué producto deja más ganancia (vender más ≠ ganar más).
+- Descarga de las ventas filtradas en CSV.
 
-Python 3
+## Tecnologías
+Python · Pandas · NumPy · Plotly Express · Streamlit
 
-Streamlit
-
-Pandas (si aplica)
-
-NumPy (si aplica)
-
-▶️ Cómo ejecutar el proyecto
-
-1. Clona este repositorio
-
+## Cómo ejecutarlo
+```bash
 git clone https://github.com/xanatperalta98/streamlit_test1.git
-
-
-2. Accede al directorio del proyecto
-
 cd streamlit_test1
-
-
-3. Instala las dependencias
-
 pip install -r requirements.txt
-
-
-4. Ejecuta la aplicación
-
 streamlit run app.py
+```
+
+## Qué demuestra este proyecto
+Generación y limpieza de datos tabulares, agregaciones con `groupby`,
+indicadores de negocio (ventas, ganancia, margen) y visualización interactiva
+orientada a decisiones.
